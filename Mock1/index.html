@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    background: white;
+    padding:15px 25px;
+    justify-content: space-between;
+    box-shadow: 2px 4px;
+}
+.nav-left{
+    display: flex;
+   align-items: center;
+    justify-content: space-between;
+    color: rgb(24, 24, 254);
+    cursor: pointer;
+    gap: 20px;
+}
+.order-card{
+    display: grid;
+  grid-template-columns: repeat(3 ,0.2fr);
+    gap: 20px;
+    padding: 20px;
+    grid-auto-columns: 100px;
+    text-align: center;
+
+}
+.card{
+    background-color: red;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.card img{
+width: 130px;
+}
+.mid-box{
+    display: grid;
+grid-template-columns: repeat(4,0.2fr);
+padding: 20px;
+gap: 20px;
+}
+.box{
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+.box img{
+    width: 30px;
+}
+.banner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+padding: 20px;
+background-color: #e6e3e3;
+}
+.banner img{
+    width: 300px;
+}
+@media (max-width:900px) {
+   .order-card{
+grid-template-columns: 1fr 1fr 1fr;
+   } 
+   .mid-box{
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+   }
+} 
+  @media(max-width:600px){
+    .navbar{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .order-card{
+        grid-template-columns: 1fr;
+    }
+    .mid-box{
+        grid-template-columns: 1fr;
+    }
+  }  
+
+</style>
+<body>
+    <div class="navbar">
+<div class="nav-left">
+    <h1>Domino's Pizza</h1>
+    <p>OUR MENU</p>
+     <p>DOMINO'S STORES</p>
+    <p>GIFT CARD</p>
+    <p>CORPORATE ENQUIRY</p>
+    <p>CONTACT</p>
+</div>
+<button style="background-color: red; padding: 10px;">Download App</button>
+    </div>
+    <h2 style="color: black;">Order</h2>
+    <div class="order-card">
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png"
+            alt="VEG PIZZA">
+            <p>A delight for veggie lovers!Choose from our wide range of delicious vegetarain pizzas,it's softer and tastier</p>
+            <button style="color: red;">VIEW ALL</button>
+        </div>
+    
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png"
+            alt="OUR MENU">
+            <p>Indulge into mouth-watering taste of Pizza maniarange,perfect answer to all your food cravings</p>
+            <button style="color: red;">VIEW ALL</button>
+        </div>
+         
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png"
+            alt="OUR MENU">
+            <p>Choose your favourite non-veg pizza from the Domino's Pizza menu.Get fresh non-veg pizza with your choice of cruts and toppings</p>
+            <button style="color: red;">VIEW ALL</button>
+        </div>
+       
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png"
+            alt="OUR MENU">
+            <p>Choose your favourite non-veg pizza from the Domino's Pizza menu.Get fresh non-veg pizza with your choice of cruts and toppings</p>
+            <button style="color: red;">VIEW ALL</button>
+        </div>
+        
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png"
+            alt="VEG PIZZA">
+            <p>A delight for veggie lovers!Choose from our wide range of delicious vegetarain pizzas,it's softer and tastier</p>
+            <button style="color: red;">VIEW ALL</button>
+        </div>
+        
+        <div class="card">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png"
+            alt="OUR MENU">
+            <p>Indulge into mouth-watering taste of Pizza maniarange,perfect answer to all your food cravings</p>
+            <button style="color: red;">VIEW ALL</button>
+        </div>
+    </div>
+    <h2 style="color: black;">Explore</h2>
+    <div class="mid-box">
+        <div class="box">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"
+            alt="OUR MENU">
+            <p>Explore our range of delicious Pizzas delivered in 30minutes</p><hr>
+            <p style="color: red;">  DISCOVER PIZZA</p>
+        </div>
+        <div class="box">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"
+            alt="OUR MENU">
+            <p>Explore our range of delicious Pizzas delivered in 30minutes</p><hr>
+            <p style="color: red;">DISCOVER PIZZA</p>
+        </div>
+        <div class="box">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"
+            alt="OUR MENU">
+            <p>Explore our range of delicious Pizzas delivered in 30minutes</p><hr>
+            <p style="color: red;">DISCOVER PIZZA</p>
+        </div>
+        <div class="box">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"
+            alt="OUR MENU">
+            <p>Explore our range of delicious Pizzas delivered in 30minutes</p><hr>
+            <p style="color: red;">DISCOVER PIZZA</p>
+        </div>
+        <div class="box">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"
+            alt="OUR MENU">
+            <p>Explore our range of delicious Pizzas delivered in 30minutes</p><hr>
+            <p style="color: red;">DISCOVER PIZZA</p>
+        </div>
+        <div class="box">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"
+            alt="OUR MENU">
+            <p>Explore our range of delicious Pizzas delivered in 30minutes</p><hr>
+            <p style="color: red;">DISCOVER PIZZA</p>
+        </div>
+        <div class="box">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"
+            alt="OUR MENU">
+            <p>Explore our range of delicious Pizzas delivered in 30minutes</p><hr>
+            <p style="color: red;">DISCOVER PIZZA</p>
+        </div>
+        <div class="box">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%203.06.17%20PM_590391.png"
+            alt="OUR MENU">
+            <p>Explore our range of delicious Pizzas delivered in 30minutes</p><hr>
+            <p style="color: red;">DISCOVER PIZZA</p>
+        </div>
+    </div>
+    <div class="banner">
+        <img src="https://coding-platform.s3.amazonaws.com/dev/lms/tickets/48f2fc25-38f4-4d25-a878-78f15988b371/kXSpyg2iCHrCEljP.png">
+        <div>
+            <h2>Unlock Exclusive Offers</h2>
+            <p>for lightning fast ordering experince download domino's app</p>
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%202.47.09%20PM_558991.png">
+            <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-21/Screenshot%202022-12-21%20at%202.47.43%20PM_652243.png">
+        </div>
+    </div>
+</body>
+</html> 
